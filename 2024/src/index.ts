@@ -1,7 +1,7 @@
-import { DayPlus8 } from "./day-8/day-plus-8";
+import { Day9 } from "./day-9/day-9";
 
 const Main = () => {
-  const result = DayPlus8();
+  const result = Day9();
   return result;
 };
 
