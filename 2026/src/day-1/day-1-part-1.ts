@@ -1,4 +1,4 @@
-import { readFile } from "../../services/read-data";
+import { readFile } from "../services";
 
 export const Day1 = async () => {
   const dataRead = "src/day-1/data/data.txt";

@@ -52,3 +52,24 @@ export const sortOccurrences = <T>(map: Map<T, number>): Map<T, number> => {
 export const uniqueValues = <T>(arr: T[]): T[] => {
   return [...new Set(arr)];
 };
+/**
+ * Get a cell from a 2D matrix.
+ */
+export const getCell = <T>(matrix: T[][], row: number, col: number): T | undefined => {
+  if (isInsideMatrix(matrix, row, col)) {
+    return matrix[row][col];
+  }
+  return undefined;
+};
+
+/**
+ * Check if a position is inside the matrix.
+ */
+export const isInsideMatrix = (matrix: unknown[][], row: number, col: number): boolean => {
+  return (
+    row >= 0 &&
+    row < matrix.length &&
+    col >= 0 &&
+    col < matrix[0].length
+  );
+};

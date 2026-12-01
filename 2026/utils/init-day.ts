@@ -1,6 +1,6 @@
 import * as fs from "fs";
 import * as path from "path";
-import { fetchAdventData } from "../services/data-service";
+import { fetchAdventData } from "../src/services/data-service";
 
 const day = process.argv[2];
 
