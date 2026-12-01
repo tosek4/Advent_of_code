@@ -1,6 +1,6 @@
-import { readFile } from "./readData";
+import { readFile } from "../../services/read-data";
 
-export const DayPlus1 = async () => {
+export const Day1 = async () => {
   const dataRead = "src/day-1/data/data.txt";
   const formatData = (await readFile(dataRead))
     .trim()
@@ -16,12 +16,11 @@ export const DayPlus1 = async () => {
     [...mapItems.entries()].sort((a, b) => a[1] - b[1]),
   );
 
-  const firstThreeItems = Array.from(sortedMap.entries()).slice(0, 3);
+  const lastThreeItems = Array.from(sortedMap.entries()).slice(-3);
 
-  const sumOfLastThreeItems = firstThreeItems.reduce(
+  const sumOfLastThreeItems = lastThreeItems.reduce(
     (acc, [key, value]) => acc * key,
     1,
   );
-
   return sumOfLastThreeItems;
 };
