@@ -1,7 +1,7 @@
-import {  Day3Part2 } from "./day-3/day-3-part-2";
+import { Day4Part1 } from "./day-4/day-4-part-1";
 
 const Main = () => {
-  const result = Day3Part2();
+  const result = Day4Part1();
   return result;
 };
 
