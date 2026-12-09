@@ -18,3 +18,5 @@ export type Instruction =
       first: string;
       second: string;
     };
+
+export type Equation = Float64Array;
