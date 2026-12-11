@@ -30,3 +30,12 @@ export const printTimes: Record<string, number> = {
   L: 11,
   J: 13,
 };
+export type Possibilities = string[][][];
+
+export const possibleTiles = ["|", "-", "F", "7", "L", "J"];
+
+export const initializePossibilities = (board: string[][]): Possibilities => {
+  return board.map((row) =>
+    row.map((tile) => (tile === "." ? [...possibleTiles] : [tile])),
+  );
+};
