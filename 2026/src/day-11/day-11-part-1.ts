@@ -1,29 +1,6 @@
 import { toLines } from "../services";
 import { readFile } from "../services/read-data";
-
-const calculate = (firstArg: string, secondArg: string, operator: string) => {
-  const firstNum = parseInt(firstArg);
-  const secondNum = parseInt(secondArg);
-
-  switch (operator) {
-    case "+":
-      return firstNum + secondNum;
-    case "-":
-      return firstNum - secondNum;
-    case "*":
-      return firstNum * secondNum;
-    case "/":
-      return firstNum / secondNum;
-    case "<":
-      return firstNum < secondNum;
-    case ">":
-      return firstNum > secondNum;
-    case "==":
-      return firstNum === secondNum;
-    default:
-      throw new Error(`Invalid operator: ${operator}`);
-  }
-};
+import { calculate } from "./utils";
 
 export const Day11Part1 = async () => {
   const dataRead = "src/day-11/data/data.txt";
